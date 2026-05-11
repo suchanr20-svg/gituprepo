@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osobní web | Home</title>
+    
+    <!-- Propojení na tvůj CSS soubor -->
+    <link rel="stylesheet" href="web.css">
+    
+    <!-- Opravený link na ikony Font Awesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="o-me.html"><i class="fas fa-user"></i> Hry</a></li>
+                <li><a href="zviratka.html"><i class="fas fa-paw"></i> Zvířátka</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Horní sekce s obrázkem KLSM.jpg na pozadí, výška se přizpůsobí obsahu -->
+        <section class="hero" style="background-image: url('KLSM.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; height: auto; min-height: 1000px; background-color: transparent; display: flex; flex-direction: column; justify-content: flex-end; padding: 80px 50px;">
+            <h1>Radim Suchán</h1>
+            <p>Student | Hráč her</p>
+        </section>
+		
+        <!-- Sekce s boxem a textem -->
+        <section class="content-section">
+            <div class="center-content">
+                <!-- Užší a vyšší box s tvým obrázkem -->
+                <div class="blue-box" style="flex: 0 0 320px; height: 500px; overflow: hidden; border: 5px solid white;">
+                    <img src="JA.jpg" alt="To jsem já" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                </div>
+
+                <!-- Text vpravo -->
+                <div class="text-wrapper">
+                    <h2 class="section-title">Další myšlenky</h2>
+                    <p class="section-text">
+                        Toto jsem já. Když chceš udělat nějakou blbost tak mi řekni, jdu do toho. Obrázek výše jsem fotil, nepoužil jsem na to umělou inteligenci.
+                    </p>
+                    
+                    <!-- Tlačítko pro přímé otevření Gmailu -->
+                    <a href="https://gmail.com" target="_blank" class="contact-btn">
+                        <i class="fas fa-envelope"></i> KONTAKT
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
